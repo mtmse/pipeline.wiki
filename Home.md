@@ -12,3 +12,12 @@ Welcome to the pipeline wiki!
 
 ## Import Maven project in Eclipse ##
 Import the project from the java view, select import/Maven project and specify the root folder (can be a sub folder of this project, if you don't want to import everything)
+
+## Strange errors ##
+### Misconfigured. No 'class' in configuration for pef:validate ###
+`com.xmlcalabash.core.XProcException: Misconfigured. No 'class' in configuration for pef:validate`
+
+_Solution_
+
+"This bug happens sometimes. The only thing you can do is stop the server and try again."
+http://www.daisy.org/forums/19542
