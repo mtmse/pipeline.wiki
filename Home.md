@@ -1,5 +1,28 @@
 Welcome to the pipeline wiki!
 
+## Building and running ##
+
+`make dist-deb`
+
+Install (and start):
+
+`sudo dpkg -i assembly/target/daisy-pipeline2_[version].deb`
+
+Note! The installation starts pipeline automatically, but there is a minutes delay before it is available.
+
+List installed packages:
+
+`sudo dpkg-query -l 'daisy*'`
+
+Uninstall:
+
+`sudo dpkg -r daisy-pipeline2`
+
+Optionally, run manually with: `sudo -u pipeline2 /opt/daisy-pipeline2/bin/pipeline2`
+Make sure that the installation (above) isn't running.
+
+The web ui is handled separately.
+
 ## Find places where an artifact is referenced ##
 `grep -r -l --include="pom.xml" "<artifactId>artifact-id</artifactId>" .`
 
